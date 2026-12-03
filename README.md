@@ -1,6 +1,6 @@
 ## Hi, I'm Kiran 👋
 
-**Design Engineer** in Minneapolis. I design in Figma and ship in code: React, TypeScript and Tailwind on the front end, Supabase and APIs on the back end. I spend most of my time on AI products, design systems and healthcare interfaces where clarity and trust matter.
+**Design Engineer**. I design in Figma and ship in code: React, TypeScript and Tailwind on the front end, Supabase and APIs on the back end. I spend most of my time on AI products, design systems and healthcare interfaces where clarity and trust matter.
 
 - 🩺 Currently designing and building medical-device dashboards and AI alert UI at **Intellectt** (client: Abbott)
 - 🚀 Founding design engineer at **Aware**, an AI consumer health app I took from idea to working product
